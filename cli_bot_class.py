@@ -46,7 +46,7 @@ class Record:
         for phone in self.phones:
             if phone.value == phone_num:
                 return phone
-            return None
+        return None
 
     def __str__(self):
         return f"Contact name: {self.name.value}, phones: {'; '.join(p.value for p in self.phones)}"
